@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===================== */
+/* THEME VARIABLES */
+/* ===================== */
+
+/* DARK (default) */
+:root {
+  --bg-main: #020617;
+  --bg-card: #0f172a;
+  --bg-soft: rgba(15, 23, 42, 0.6);
+
+  --text-main: #ffffff;
+  --text-muted: #94a3b8;
+
+  --border-color: #1e293b;
+}
+
+/* LIGHT */
+html.light {
+  --bg-main: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-soft: rgba(255, 255, 255, 0.75);
+
+  --text-main: #0f172a;
+  --text-muted: #475569;
+
+  --border-color: #e2e8f0;
+}
+
+/* ===================== */
+/* BASE APPLY */
+/* ===================== */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+
+  background: var(--bg-main);
+  color: var(--text-main);
+
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ===================== */
+/* UTILITY HELPERS */
+/* ===================== */
+
+/* Backgrounds */
+.bg-main {
+  background: var(--bg-main);
+}
+
+.bg-card {
+  background: var(--bg-card);
+}
+
+.bg-soft {
+  background: var(--bg-soft);
+}
+
+/* Text */
+.text-main {
+  color: var(--text-main);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* Borders */
+.border-theme {
+  border-color: var(--border-color);
+}
